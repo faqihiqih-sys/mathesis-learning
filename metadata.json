@@ -1,0 +1,6 @@
+{
+  "name": "Mathesis",
+  "description": "An editorial learning management system crafted with restraint, clarity, and deep reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
